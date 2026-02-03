@@ -1,0 +1,15 @@
+{
+  "name": "debug-mode",
+  "version": "0.1.0",
+  "description": "Zero-dependency debug logging for AI coding agents",
+  "main": "./src/server.ts",
+  "exports": {
+    "./server": "./src/server.ts",
+    "./client": "./src/client.ts",
+    "./reader": "./src/reader.ts"
+  },
+  "bin": {
+    "debug-server": "./src/server.ts"
+  },
+  "license": "MIT"
+}
